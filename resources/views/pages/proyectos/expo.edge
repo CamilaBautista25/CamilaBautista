@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Expo</title>
+</head>
+<body class="bg-[#1a1033] text-white font-['Josefin_Sans',sans-serif]">
+
+  @!navbar({ active: 'proyectos' })
+
+  <div class="home relative min-h-screen overflow-hidden">
+
+    <div class="absolute -bottom-40 -right-32 h-[28rem] w-[28rem] rounded-full bg-purple-600/40 blur-[120px]"></div>
+    <div class="absolute top-1/3 -left-40 h-96 w-96 rounded-full bg-fuchsia-700/30 blur-[120px]"></div>
+
+    <main class="relative z-10 mx-auto max-w-4xl px-6 py-10 md:px-10 md:py-14">
+
+      <div class="mt-8">
+        <a href="/proyectos" class="border-b border-white text-sm hover:text-cyan-400">Regresar a proyectos</a>
+      </div>
+
+      <h1 class="text-center mt-4 bg-cyan-400 bg-clip-text text-4xl font-semibold text-transparent md:text-5xl">
+        Expo
+      </h1>
+      <img src="/Imagenes/Door to Door.png" alt="Logo Door to Door" class="mx-auto mt-6 block h-full max-h-72 w-auto object-contain">
+      <div class="mt-8 grid gap-8 md:grid-cols-3">
+
+        <div class="md:col-span-2">
+          <h2 class="text-lg font-semibold">Acerca del proyecto</h2>
+          <p class="mt-2 text-sm leading-relaxed text-white/80">
+            Door to Door conecta a salvadoreños en el extranjero con agencias y personas de 
+            encomiendas confiables en El Salvador, a través de una aplicación intermediaria. 
+            Fui diseñadora UX/UI en Figma y co-creadora de la idea, y durante la presentación 
+            en Expo-Logros 2025 en ¡Supérate! Fundación Poma, hice networking en inglés con 
+            quienes visitaron nuestro stand.
+          </p>
+
+          <h2 class="mt-6 text-lg font-semibold">¿Qué aprendí?</h2>
+          <p class="mt-2 text-sm leading-relaxed text-white/80">
+            Aprendí a trabajar en equipo y ser intermediria cuando se presentaba 
+            algun inconveniente dentro del equipo, también aprendí a presentar un 
+            proyecto y responder preguntas sobre esté en ingles. 
+          </p>
+          <a href="https://www.figma.com/proto/4i0JfYkxuc5d3dUvJHGdj3/G1---DoorToDoor?node-id=156-260&t=w0YVVHwY3GSmOHK6-1"
+          target="_blank" rel="noopener noreferrer" class="mt-6 inline-block rounded-full bg-gradient-to-r from-cyan-400 to-fuchsia-600 px-5 py-2 text-sm font-medium hover:opacity-90">
+          Ver prototipo en Figma
+          </a>
+        </div>
+
+        <div class="space-y-4 text-sm">
+          <div>
+            <h3 class="font-semibold">Mi rol</h3>
+            <p class="text-white/80">Diseñadora UX/UI en Figma, co-creadora de la idea y networking durante la presentación.</p>
+          </div>
+          <div>
+            <h3 class="font-semibold">Herramientas</h3>
+            <p class="text-white/80">Figma</p>
+            <p class="text-white/80">Office 365</p>
+          </div>
+          <div>
+            <h3 class="font-semibold">Fecha</h3>
+            <p class="text-white/80">2025</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-6">
+        <img src="/Imagenes/Door to Door1.png" alt="Pantalla de la app" class="aspect-video w-full rounded-xl border border-white/10 object-cover">
+        <img src="/Imagenes/Door to Door2.png" alt="Pantalla de la app" class="aspect-video w-full rounded-xl border border-white/10 object-cover">
+     </div>
+
+     <div class="mt-8 flex items-center justify-between">
+        <a href="/proyectos/hackathon" class="border-b border-white text-sm hover:text-cyan-400">Anterior</a>
+        <a href="/proyectos/expotech" class="border-b border-white text-sm hover:text-cyan-400">Siguiente</a>
+     </div>
+    </main>
+  </div>
+    
+</body>
+</html>
