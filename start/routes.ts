@@ -19,6 +19,7 @@ router.on('/proyectos/hackathon').render('pages/proyectos/hackathon')
 router.on('/proyectos/expo').render('pages/proyectos/expo')
 router.on('/proyectos/expotech').render('pages/proyectos/expotech')
 router.on('/proyectos/multimedia').render('pages/proyectos/multimedia')
+router.on('/proyectos/logicmate').render('pages/proyectos/logicmate')
 router
   .group(() => {
     router.get('signup', [controllers.NewAccount, 'create'])
